@@ -1,0 +1,20 @@
+1. Jane's User Identity is in the Operations OU. (RBAC)
+2. Jane doesn't have access to HR OU. She's currently in the Operations OU. She had the wrong OU assigned to her. She's an HR Payroll Specialist.
+3. Jane Cooper is currently a member of Operations-Users. She should be a member of HR-Users.
+
+
+This caused the issue because she was placed in the incorrect OU. This caused the issue for Jane which caused her access to be denied. I'm about to move her into the new OU
+
+Ticket number: NMG-0047
+Affected user: Jane Cooper (jcooper@NMG.com)
+Issue reported: Unable to access HR shared resources. Desktop policies and mapped drives differ from those of teammates.
+
+Root cause: Jane Cooper's issue was due to the fact that she was placed inside the wrong OU and Security Group. This was why she had incorrect access.
+
+Fix applied: I moved Jane Cooper to the correct HR-OU and corrected her security group to HR-Users
+
+Verification: I confirmed the issue was resolved by reviewing the OU and the Security Group Members List and taking screenshots.
+
+Date resolved: 12/20/2026
+
+Resolved by: Dwayne Johnson
