@@ -1,10 +1,10 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-[Provide 3 to 5 sentences describing what was broken at Northstar Medical Group. Mention the MSP mismanagement, lack of structure, manual processes, and HIPAA risks that existed before your project.]
+* This project is based on a fictional healthcare company called Northstar Medical Group. They hired an outside IT company (an MSP) to manage their user accounts, which worked when they were small but turned into a mess over time. Accounts were added by hand with no structure, so some people had too much access and others didn't have enough. Nothing was documented, and some former employees' accounts stayed active for months. In healthcare, that puts a company at risk of HIPAA violations and serious fines.
 
 ## Solution Overview
-[Provide 4 to 6 sentences describing what you built and how it solved the problem. Cover the new domain creation, the structural OU design, the security groups, the flat RBAC model, and how user provisioning was secured.]
+* My solution was to rebuild Northstar's user account system from scratch in Active Directory. I set up and tested a server with a static IP, made it the Domain Controller, and created a new domain called NMG.com. I then created Organizational Units (OUs) to keep HR, IT, Finance, and Operations separate and organized, with a standard username format (Jane Cooper becomes jcooper@NMG.com). Each department has its own security group, so new users only get the access their role needs (a flat RBAC model). I also worked through a mock support ticket where a user had been given the wrong level of access, and I corrected it by moving them to the right group.
 
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
@@ -26,5 +26,6 @@
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
-* [Add your second key accomplishment here]
-* [Add your third key accomplishment here]
+* Solved a mock ticket where a user was given incorrect access!
+* Provisioned 15 user accounts with consistent naming conventions and attribute standards
+* I fully documented my steps end-to-end
