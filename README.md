@@ -7,7 +7,7 @@
 * The solution was to create a basic employee onboarding process using Active Directory. I created a chart that showed what level of access each employee should have based on their job role aka RBAC: Role-Based Access Control). This helped make sure employees only had access to what they needed. I also created a sample support ticket showing what could happen if an employee was accidentally given the wrong level of access.
 
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+* https://youtu.be/r2clgG9Qr9A
 
 ## Tools Used
 * Windows Server
