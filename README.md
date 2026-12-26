@@ -1,10 +1,10 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-* This project is based on a fictional healthcare company called Northstar Medical Group. They hired an outside IT company (an MSP) to manage their user accounts, which worked when they were small but turned into a mess over time. Accounts were added by hand with no structure, so some people had too much access and others didn't have enough. Nothing was documented, and some former employees' accounts stayed active for months. In healthcare, that puts a company at risk of HIPAA violations and serious fines.
+* The project was based on a fictional company called Northstar Medical Group. The company was growing quickly and had hired a third-party company to manage employee accounts and access. At first, everything worked fine, but as the company grew, problems started to come up. There were no clear rules for who could access certain information. Employees were given access without a consistent process, there was no way to properly track access changes, and this created potential HIPAA and security risks.
 
 ## Solution Overview
-* My solution was to rebuild Northstar's user account system from scratch in Active Directory. I set up and tested a server with a static IP, made it the Domain Controller, and created a new domain called NMG.com. I then created Organizational Units (OUs) to keep HR, IT, Finance, and Operations separate and organized, with a standard username format (Jane Cooper becomes jcooper@NMG.com). Each department has its own security group, so new users only get the access their role needs (a flat RBAC model). I also worked through a mock support ticket where a user had been given the wrong level of access, and I corrected it by moving them to the right group.
+* The solution was to create a basic employee onboarding process using Active Directory. I created a chart that showed what level of access each employee should have based on their job role aka RBAC: Role-Based Access Control). This helped make sure employees only had access to what they needed. I also created a sample support ticket showing what could happen if an employee was accidentally given the wrong level of access.
 
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
